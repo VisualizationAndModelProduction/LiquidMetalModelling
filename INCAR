@@ -1,0 +1,31 @@
+SYSTEM = Ga500
+ENCUT = 175 # energy cutoff in eV
+LREAL = A # real space projection
+PREC = Normal # chose Low only after tests
+EDIFF = 1E-5 # do not use default (too large drift)
+ISMEAR = 1 # 0 Gaussian smearing, 1 Methfessel-Paxton (metals)  
+ISPIN = 1 # non-spin-polarized calculations
+SIGMA = 0.2 # for liquid metals
+ALGO = Very Fast # recommended for MD (fall back ALGO = Fast)
+MAXMIX = 40 # reuse mixer from one MD step to next
+ISYM = 0 # no symmetry
+ISIF = 0 # 2 calculate stress tensor (comp. expensive)
+NELMIN = 4 # minimum 4 steps per time step, avoid breaking
+IBRION = 0 # 0 MD, 2 CG GeomOpt
+NWRITE = 2 # how much to write to output file
+LCHARG = .FALSE.
+LWAVE = .FALSE.
+GGA = PS # PBEsol
+
+##_MD_SETTINGS_##
+MDALGO = 5 # Canonical NVT velocity rescale
+CSVR_PERIOD = 25 # this x POTIM = coupling time
+NBLOCK = 1 # steps for DOS calculation and other things
+POTIM = 4 # timestep in fs
+NSW = 2500 # number of steps
+TEBEG = 323.15 # Min temp in K
+#TEEND = 323.15 # Max temp in K
+
+##_Performance_Settings_##
+NPAR=2
+
